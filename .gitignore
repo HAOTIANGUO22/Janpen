@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments
+.venv/
+.venv_cuda/
+venv/
+env/
+
+# Generated media/subtitles
+subtitle_output/
+backups/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wav
+*.srt
+
+# Model/cache data
+.cache/
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Windows/local shortcuts and logs
+*.lnk
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

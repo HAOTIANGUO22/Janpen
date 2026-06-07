@@ -29,8 +29,7 @@ models/
 *.pth
 *.onnx
 
-# Windows/local shortcuts and logs
-*.lnk
+# Windows/local logs
 *.log
 
 # OS/editor
